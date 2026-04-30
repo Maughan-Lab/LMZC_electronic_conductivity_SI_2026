@@ -1,5 +1,4 @@
-Data and supporting information for _Electronic conduction as the origin of interfacial degra-
-dation in metal chloride solid electrolytes_ (DOI: TBA)
+Data and supporting information for _Electronic conduction as the origin of interfacial degradation in metal chloride solid electrolytes_ (DOI: TBA)
 
 **NPD:** Neutron powder diffraction collected at the HB-2A diffractometer at the High Flux Isotope Reactor at Oak Ridge National Laboratory.
 Includes raw data, TOPAS project files, and text files with Pawley fits.
